@@ -1,6 +1,8 @@
 # Pablo Santos
 
-**Desenvolvedor de software** com foco em aplicações web, usando Angular, React, NestJS e .NET.
+**Desenvolvedor Full Stack | Angular, React, NestJS e .NET**
+
+Desenvolvo aplicações web corporativas de ponta a ponta, da interface às APIs e à modelagem de dados. Trabalho com arquitetura em camadas, autenticação, integração entre sistemas e testes automatizados, com atenção à qualidade e à facilidade de manutenção do código.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pablo-carvalho-927b1221a/)
 
