@@ -60,6 +60,11 @@ Desenvolvo aplicações web corporativas de ponta a ponta, da interface às APIs
 | [CleanArchMvc](https://github.com/pablokz1/CleanArchMvc) | Aplicação MVC organizada em camadas, com testes de domínio | C#, .NET |
 | [A3-Sistemas-Distribuidos](https://github.com/pablokz1/A3-Sistemas-Distribuidos) | API acadêmica para gestão de clientes, estoque, vendas e relatórios | JavaScript |
 
+## Achievements
+
+<a href="https://github.com/pablokz1?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="80" alt="Pull Shark" title="Pull Shark: pull requests aceitos" /></a>
+<a href="https://github.com/pablokz1?tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="80" alt="Quickdraw" title="Quickdraw: issue ou pull request encerrado em até 5 minutos" /></a>
+
 ## Linguagens mais usadas
 
 ![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=pablokz1&layout=compact&hide_border=true&theme=transparent&locale=pt-br)
