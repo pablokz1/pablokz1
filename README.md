@@ -62,7 +62,7 @@ Desenvolvo aplicações web corporativas de ponta a ponta, da interface às APIs
 
 ## Achievements
 
-<a href="https://github.com/pablokz1?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="80" alt="Pull Shark" title="Pull Shark: pull requests aceitos" /></a>
+<a href="https://github.com/pablokz1?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="80" alt="Pull Shark x2" title="Pull Shark x2 (bronze): 16 pull requests aceitos" /></a> <strong>x2</strong>
 <a href="https://github.com/pablokz1?tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="80" alt="Quickdraw" title="Quickdraw: issue ou pull request encerrado em até 5 minutos" /></a>
 
 ## Linguagens mais usadas
